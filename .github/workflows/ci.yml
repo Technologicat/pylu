@@ -79,7 +79,7 @@ jobs:
         if: runner.os == 'Windows'
 
       - name: Install build and test dependencies
-        run: pip install meson-python meson ninja Cython numpy pytest
+        run: pip install meson-python meson ninja Cython numpy pytest spiritlevel
 
       - name: Install package
         run: pip install --no-build-isolation -e .
@@ -109,7 +109,7 @@ jobs:
           # as of 4.2.0, so cp315 needs no opt-in beyond naming it here.
           CIBW_BUILD: "cp311-* cp312-* cp313-* cp314-* cp315-*"
           CIBW_SKIP: "*-win32 *-manylinux_i686 *-musllinux*"
-          CIBW_TEST_REQUIRES: pytest numpy Cython
+          CIBW_TEST_REQUIRES: pytest numpy Cython spiritlevel
           CIBW_TEST_COMMAND: pytest {project}/tests/ -v
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

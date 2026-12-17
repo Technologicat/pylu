@@ -7,7 +7,6 @@
 
 ![version on PyPI](https://img.shields.io/pypi/v/pylu)
 ![PyPI package format](https://img.shields.io/pypi/format/pylu)
-![dependency status](https://img.shields.io/librariesio/github/Technologicat/pylu)
 
 ![license](https://img.shields.io/pypi/l/pylu)
 ![open issues](https://img.shields.io/github/issues/Technologicat/pylu)

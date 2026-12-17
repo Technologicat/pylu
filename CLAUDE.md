@@ -37,6 +37,8 @@ pdm run pytest tests/ -v
 
 22 tests covering all 6 public functions, edge cases (1×1, identity, singular), the multi-RHS workflow, banded vs. non-banded equivalence, and cimport verification.
 
+Plus `tests/test_docs.py`, which checks with `spiritlevel` that every tracked Markdown file's links and tables of contents resolve. So a push touching only Markdown can fail CI, and is worth watching.
+
 ## Architecture
 
 ### The .pxd contains the implementations

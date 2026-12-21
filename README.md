@@ -1,5 +1,7 @@
 # PyLU
 
+Small nogil-compatible linear equation system solver
+
 ![top language](https://img.shields.io/github/languages/top/Technologicat/pylu)
 ![supported Python versions](https://img.shields.io/pypi/pyversions/pylu)
 ![supported implementations](https://img.shields.io/pypi/implementation/pylu)
@@ -11,8 +13,6 @@
 ![license](https://img.shields.io/pypi/l/pylu)
 ![open issues](https://img.shields.io/github/issues/Technologicat/pylu)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](http://makeapullrequest.com/)
-
-Small nogil-compatible Cython-based solver for linear equation systems `A x = b`.
 
 We use [semantic versioning](https://semver.org/).
 
